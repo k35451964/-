@@ -486,3 +486,8 @@ textarea { resize: vertical; line-height: 1.5; }
 .eq-details summary { cursor: pointer; font-weight: 800; }
 .eq-details[open] summary { margin-bottom: 12px; }
 #eval-questions { margin-top: 12px; }
+
+/* 1단계 귀납적 문제 인식 (관찰 사실 → 규칙 → 탐구 문제) */
+.problem-steps { display: grid; gap: 14px; }
+.problem-steps .field-title { display: flex; align-items: center; gap: 8px; }
+.problem-steps .step-badge { width: 24px; height: 24px; font-size: 13px; flex: none; }

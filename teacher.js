@@ -658,7 +658,7 @@ function buildReport(t, aiMsgs) {
 
     return `
     <div class="report-grid">
-        ${sec('1. 문제 인식', `<p>${text(s.problem)}</p>${by('story')}`, '', 1)}
+        ${sec('1. 문제 인식', `<dl class="rp-obs"><dt>관찰한 사실</dt><dd>${text(s['obs.facts'])}</dd><dt>찾은 규칙</dt><dd>${text(s['obs.rule'])}</dd><dt>탐구 문제</dt><dd><b>${text(s.problem)}</b></dd></dl>${by('story')}`, '', 1)}
         ${sec('2. 가설 설정과 실험 설계', `
             <div class="rp-hypo"><span class="rp-tag ${submitted ? 'ok' : ''}">${submitted ? '전송됨' : '작성 중'}</span> <b>① 가설</b> ${escapeHtml(hypo)}</div>
             <p class="rp-subhead"><b>② 실험 설계</b></p>

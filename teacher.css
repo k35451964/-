@@ -182,3 +182,7 @@ body.no-scroll { overflow: hidden; }
 .tc-unassigned { color: #d35400; font-weight: 800; }
 .check-line { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; margin-top: 4px; cursor: pointer; }
 .check-line input { margin-top: 3px; }
+
+.rp-obs { display: grid; grid-template-columns: 92px 1fr; gap: 6px 10px; margin: 0; }
+.rp-obs dt { font-weight: 700; color: #64748b; font-size: 13px; }
+.rp-obs dd { margin: 0; white-space: pre-line; }

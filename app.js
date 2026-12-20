@@ -747,7 +747,8 @@ function moveComicZoom(dir) {
 
 function finishStory() {
     if (!canSubmit('story')) return;
-    if (!(state.problem || '').trim() && !confirm('아직 탐구 문제를 쓰지 않았어요. 그래도 다음 단계로 넘어갈까요?')) return;
+    const blank = [['obs.facts', '관찰한 사실'], ['obs.rule', '규칙'], ['problem', '탐구 문제']].filter(([k]) => !(state[k] || '').trim()).map(([, n]) => n);
+    if (blank.length && !confirm(`아직 ${blank.join(', ')}을(를) 쓰지 않았어요. 그래도 다음 단계로 넘어갈까요?`)) return;
     if (!state['story.submittedAt']) setState({ 'story.submittedAt': new Date().toISOString(), 'story.submittedBy': whoAmI() }, true);
     advance(2);
 }
